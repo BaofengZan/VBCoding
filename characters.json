@@ -1,0 +1,4165 @@
+[
+  {
+    "char": "霜",
+    "pinyin": "shuāng",
+    "strokes": 17,
+    "radical": "雨",
+    "structure": "上下",
+    "words": [
+      "风霜",
+      "冰霜",
+      "秋霜",
+      "霜降"
+    ]
+  },
+  {
+    "char": "吹",
+    "pinyin": "chuī",
+    "strokes": 7,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "吹风",
+      "吹牛",
+      "吹拂",
+      "吹笛"
+    ]
+  },
+  {
+    "char": "落",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "艹",
+    "structure": "上下",
+    "words": [
+      "落叶",
+      "降落",
+      "日落",
+      "段落"
+    ]
+  },
+  {
+    "char": "降",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "阝",
+    "structure": "左右",
+    "words": [
+      "降落",
+      "下降",
+      "升降",
+      "霜降"
+    ]
+  },
+  {
+    "char": "飘",
+    "pinyin": "piāo",
+    "strokes": 15,
+    "radical": "风",
+    "structure": "左右",
+    "words": [
+      "飘扬",
+      "飘雪",
+      "飘动",
+      "飘落"
+    ]
+  },
+  {
+    "char": "池",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "电池",
+      "池塘",
+      "鱼池",
+      "水池"
+    ]
+  },
+  {
+    "char": "入",
+    "pinyin": "rù",
+    "strokes": 2,
+    "radical": "入",
+    "structure": "单一",
+    "words": [
+      "入口",
+      "出入",
+      "加入",
+      "入住"
+    ]
+  },
+  {
+    "char": "姓",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "女",
+    "structure": "左右",
+    "words": [
+      "姓名",
+      "百姓",
+      "姓氏",
+      "同姓"
+    ]
+  },
+  {
+    "char": "氏",
+    "pinyin": "",
+    "strokes": 4,
+    "radical": "氏",
+    "structure": "单一",
+    "words": [
+      "姓氏",
+      "赵氏",
+      "宗氏",
+      "氏族"
+    ]
+  },
+  {
+    "char": "张",
+    "pinyin": "zhāng",
+    "strokes": 7,
+    "radical": "弓",
+    "structure": "左右",
+    "words": [
+      "紧张",
+      "张开",
+      "夸张",
+      "张口"
+    ]
+  },
+  {
+    "char": "古",
+    "pinyin": "gǔ",
+    "strokes": 5,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "古诗",
+      "古代",
+      "古今",
+      "古人"
+    ]
+  },
+  {
+    "char": "胡",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "二胡",
+      "胡须",
+      "胡乱",
+      "胡子"
+    ]
+  },
+  {
+    "char": "吴",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "东吴",
+      "吴国",
+      "吴江",
+      "吴王"
+    ]
+  },
+  {
+    "char": "钱",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "钅",
+    "structure": "左右",
+    "words": [
+      "金钱",
+      "钱币",
+      "铜钱",
+      "钱包"
+    ]
+  },
+  {
+    "char": "孙",
+    "pinyin": "sūn",
+    "strokes": 6,
+    "radical": "子",
+    "structure": "左右",
+    "words": [
+      "儿孙",
+      "子孙",
+      "孙子",
+      "孙女"
+    ]
+  },
+  {
+    "char": "周",
+    "pinyin": "zhōu",
+    "strokes": 8,
+    "radical": "冂",
+    "structure": "上三包围",
+    "words": [
+      "四周",
+      "周末",
+      "周围",
+      "周岁"
+    ]
+  },
+  {
+    "char": "王",
+    "pinyin": "",
+    "strokes": 4,
+    "radical": "王",
+    "structure": "单一",
+    "words": [
+      "王子",
+      "国王",
+      "大王",
+      "女王"
+    ]
+  },
+  {
+    "char": "清",
+    "pinyin": "qīng",
+    "strokes": 11,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "清水",
+      "清晨",
+      "清早",
+      "清楚"
+    ]
+  },
+  {
+    "char": "晴",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "日",
+    "structure": "左右",
+    "words": [
+      "晴天",
+      "晴空",
+      "晴朗",
+      "晴日"
+    ]
+  },
+  {
+    "char": "眼",
+    "pinyin": "yǎn",
+    "strokes": 11,
+    "radical": "目",
+    "structure": "左右",
+    "words": [
+      "眼睛",
+      "眼泪",
+      "眼光",
+      "闭眼"
+    ]
+  },
+  {
+    "char": "睛",
+    "pinyin": "jīng",
+    "strokes": 13,
+    "radical": "目",
+    "structure": "左右",
+    "words": [
+      "眼睛",
+      "点睛",
+      "定睛",
+      "目睛"
+    ]
+  },
+  {
+    "char": "护",
+    "pinyin": "hù",
+    "strokes": 7,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "保护",
+      "爱护",
+      "守护",
+      "护士"
+    ]
+  },
+  {
+    "char": "害",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "宀",
+    "structure": "上中下",
+    "words": [
+      "害怕",
+      "害虫",
+      "厉害",
+      "害羞"
+    ]
+  },
+  {
+    "char": "做",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "亻",
+    "structure": "左中右",
+    "words": [
+      "做事",
+      "做梦",
+      "做客",
+      "做工"
+    ]
+  },
+  {
+    "char": "事",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "亅",
+    "structure": "上下",
+    "words": [
+      "故事",
+      "事情",
+      "做事",
+      "没事"
+    ]
+  },
+  {
+    "char": "请",
+    "pinyin": "qǐng",
+    "strokes": 10,
+    "radical": "讠",
+    "structure": "左右",
+    "words": [
+      "请问",
+      "请客",
+      "请求",
+      "请坐"
+    ]
+  },
+  {
+    "char": "让",
+    "pinyin": "",
+    "strokes": 5,
+    "radical": "讠",
+    "structure": "左右",
+    "words": [
+      "让坐",
+      "让开",
+      "让步",
+      "礼让"
+    ]
+  },
+  {
+    "char": "病",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "疒",
+    "structure": "左上包围",
+    "words": [
+      "生病",
+      "病人",
+      "治病",
+      "毛病"
+    ]
+  },
+  {
+    "char": "相",
+    "pinyin": "xiāng",
+    "strokes": 9,
+    "radical": "目",
+    "structure": "左右",
+    "words": [
+      "相同",
+      "互相",
+      "相信",
+      "相遇"
+    ]
+  },
+  {
+    "char": "喜",
+    "pinyin": "xǐ",
+    "strokes": 12,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "喜欢",
+      "喜爱",
+      "欣喜",
+      "喜鹊"
+    ]
+  },
+  {
+    "char": "欢",
+    "pinyin": "huān",
+    "strokes": 6,
+    "radical": "欠",
+    "structure": "左右",
+    "words": [
+      "欢乐",
+      "欢迎",
+      "喜欢",
+      "欢呼"
+    ]
+  },
+  {
+    "char": "怕",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "忄",
+    "structure": "左右",
+    "words": [
+      "害怕",
+      "可怕",
+      "恐怕",
+      "不怕"
+    ]
+  },
+  {
+    "char": "攻",
+    "pinyin": "gōng",
+    "strokes": 7,
+    "radical": "攵",
+    "structure": "左右",
+    "words": [
+      "攻击",
+      "攻占",
+      "攻打",
+      "攻克"
+    ]
+  },
+  {
+    "char": "互",
+    "pinyin": "hù",
+    "strokes": 4,
+    "radical": "二",
+    "structure": "单一",
+    "words": [
+      "互相",
+      "互动",
+      "互助",
+      "互换"
+    ]
+  },
+  {
+    "char": "令",
+    "pinyin": "",
+    "strokes": 5,
+    "radical": "人",
+    "structure": "上下",
+    "words": [
+      "命令",
+      "口令",
+      "号令",
+      "司令"
+    ]
+  },
+  {
+    "char": "动",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "力",
+    "structure": "左右",
+    "words": [
+      "运动",
+      "动作",
+      "动画",
+      "动力"
+    ]
+  },
+  {
+    "char": "万",
+    "pinyin": "",
+    "strokes": 3,
+    "radical": "一",
+    "structure": "单一",
+    "words": [
+      "千万",
+      "万一",
+      "百万",
+      "十万"
+    ]
+  },
+  {
+    "char": "净",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "冫",
+    "structure": "左右",
+    "words": [
+      "干净",
+      "纯净",
+      "净化",
+      "洁净"
+    ]
+  },
+  {
+    "char": "阴",
+    "pinyin": "yīn",
+    "strokes": 6,
+    "radical": "阝",
+    "structure": "左右",
+    "words": [
+      "阴天",
+      "光阴",
+      "阴森",
+      "阴影"
+    ]
+  },
+  {
+    "char": "雷",
+    "pinyin": "",
+    "strokes": 13,
+    "radical": "雨",
+    "structure": "上下",
+    "words": [
+      "打雷",
+      "雷电",
+      "雷雨",
+      "雷达"
+    ]
+  },
+  {
+    "char": "电",
+    "pinyin": "",
+    "strokes": 5,
+    "radical": "田",
+    "structure": "单一",
+    "words": [
+      "闪电",
+      "电池",
+      "电影",
+      "电灯"
+    ]
+  },
+  {
+    "char": "冰",
+    "pinyin": "bīng",
+    "strokes": 6,
+    "radical": "冫",
+    "structure": "左右",
+    "words": [
+      "冰川",
+      "冰霜",
+      "冰块",
+      "冰冻"
+    ]
+  },
+  {
+    "char": "冻",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "冫",
+    "structure": "左右",
+    "words": [
+      "冰冻",
+      "果冻",
+      "冷冻",
+      "霜冻"
+    ]
+  },
+  {
+    "char": "夹",
+    "pinyin": "jiā",
+    "strokes": 6,
+    "radical": "大",
+    "structure": "单一",
+    "words": [
+      "发夹",
+      "夹杂",
+      "夹子",
+      "夹层"
+    ]
+  },
+  {
+    "char": "吃",
+    "pinyin": "chī",
+    "strokes": 6,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "吃饭",
+      "吃力",
+      "吃苦",
+      "小吃"
+    ]
+  },
+  {
+    "char": "井",
+    "pinyin": "jǐng",
+    "strokes": 4,
+    "radical": "二",
+    "structure": "单一",
+    "words": [
+      "井水",
+      "井口",
+      "井盖",
+      "水井"
+    ]
+  },
+  {
+    "char": "村",
+    "pinyin": "cūn",
+    "strokes": 7,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "乡村",
+      "村庄",
+      "村民",
+      "山村"
+    ]
+  },
+  {
+    "char": "叫",
+    "pinyin": "",
+    "strokes": 5,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "尖叫",
+      "呼叫",
+      "大叫",
+      "叫好"
+    ]
+  },
+  {
+    "char": "毛",
+    "pinyin": "",
+    "strokes": 4,
+    "radical": "毛",
+    "structure": "单一",
+    "words": [
+      "毛巾",
+      "毛衣",
+      "皮毛",
+      "绒毛"
+    ]
+  },
+  {
+    "char": "席",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "巾",
+    "structure": "左上包围",
+    "words": [
+      "主席",
+      "出席",
+      "凉席",
+      "草席"
+    ]
+  },
+  {
+    "char": "乡",
+    "pinyin": "xiāng",
+    "strokes": 3,
+    "radical": "乙",
+    "structure": "单一",
+    "words": [
+      "故乡",
+      "乡村",
+      "家乡",
+      "他乡"
+    ]
+  },
+  {
+    "char": "亲",
+    "pinyin": "qīn",
+    "strokes": 9,
+    "radical": "亠",
+    "structure": "上下",
+    "words": [
+      "亲朋",
+      "母亲",
+      "父亲",
+      "亲情"
+    ]
+  },
+  {
+    "char": "战",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "戈",
+    "structure": "左右",
+    "words": [
+      "战士",
+      "挑战",
+      "战斗",
+      "战友"
+    ]
+  },
+  {
+    "char": "面",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "面",
+    "structure": "单一",
+    "words": [
+      "里面",
+      "面条",
+      "见面",
+      "前面"
+    ]
+  },
+  {
+    "char": "想",
+    "pinyin": "xiǎng",
+    "strokes": 13,
+    "radical": "心",
+    "structure": "上下",
+    "words": [
+      "梦想",
+      "猜想",
+      "思想",
+      "想法"
+    ]
+  },
+  {
+    "char": "告",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "广告",
+      "告诉",
+      "劝告",
+      "报告"
+    ]
+  },
+  {
+    "char": "诉",
+    "pinyin": "sù",
+    "strokes": 7,
+    "radical": "讠",
+    "structure": "左右",
+    "words": [
+      "告诉",
+      "诉说",
+      "哭诉",
+      "诉苦"
+    ]
+  },
+  {
+    "char": "京",
+    "pinyin": "jīng",
+    "strokes": 8,
+    "radical": "亠",
+    "structure": "上中下",
+    "words": [
+      "北京",
+      "南京",
+      "东京",
+      "京剧"
+    ]
+  },
+  {
+    "char": "城",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "土",
+    "structure": "左右",
+    "words": [
+      "城市",
+      "长城",
+      "京城",
+      "县城"
+    ]
+  },
+  {
+    "char": "安",
+    "pinyin": "ān",
+    "strokes": 6,
+    "radical": "宀",
+    "structure": "上下",
+    "words": [
+      "安全",
+      "安静",
+      "平安",
+      "安装"
+    ]
+  },
+  {
+    "char": "广",
+    "pinyin": "guǎng",
+    "strokes": 3,
+    "radical": "广",
+    "structure": "单一",
+    "words": [
+      "宽广",
+      "广场",
+      "广大",
+      "广告"
+    ]
+  },
+  {
+    "char": "常",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "巾",
+    "structure": "上下",
+    "words": [
+      "非常",
+      "正常",
+      "经常",
+      "平常"
+    ]
+  },
+  {
+    "char": "壮",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "士",
+    "structure": "左右",
+    "words": [
+      "粗壮",
+      "强壮",
+      "壮大",
+      "壮观"
+    ]
+  },
+  {
+    "char": "观",
+    "pinyin": "guān",
+    "strokes": 6,
+    "radical": "见",
+    "structure": "左右",
+    "words": [
+      "观众",
+      "观看",
+      "壮观",
+      "观察"
+    ]
+  },
+  {
+    "char": "宽",
+    "pinyin": "kuān",
+    "strokes": 10,
+    "radical": "宀",
+    "structure": "上下",
+    "words": [
+      "宽广",
+      "宽大",
+      "宽阔",
+      "宽松"
+    ]
+  },
+  {
+    "char": "阳",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "阝",
+    "structure": "左右",
+    "words": [
+      "太阳",
+      "阳光",
+      "夕阳",
+      "阳台"
+    ]
+  },
+  {
+    "char": "道",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "知道",
+      "道路",
+      "味道",
+      "街道"
+    ]
+  },
+  {
+    "char": "送",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "送给",
+      "赠送",
+      "送别",
+      "目送"
+    ]
+  },
+  {
+    "char": "忙",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "忄",
+    "structure": "左右",
+    "words": [
+      "连忙",
+      "急忙",
+      "帮忙",
+      "匆忙"
+    ]
+  },
+  {
+    "char": "香",
+    "pinyin": "xiāng",
+    "strokes": 9,
+    "radical": "香",
+    "structure": "上下",
+    "words": [
+      "丁香",
+      "香水",
+      "香味",
+      "香气"
+    ]
+  },
+  {
+    "char": "甜",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "甘",
+    "structure": "左右",
+    "words": [
+      "甘甜",
+      "甜美",
+      "香甜",
+      "甜蜜"
+    ]
+  },
+  {
+    "char": "温",
+    "pinyin": "wēn",
+    "strokes": 12,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "温暖",
+      "温泉",
+      "温和",
+      "温度"
+    ]
+  },
+  {
+    "char": "暖",
+    "pinyin": "nuǎn",
+    "strokes": 13,
+    "radical": "日",
+    "structure": "左右",
+    "words": [
+      "温暖",
+      "暖和",
+      "暖气",
+      "保暖"
+    ]
+  },
+  {
+    "char": "颜",
+    "pinyin": "",
+    "strokes": 15,
+    "radical": "页",
+    "structure": "左右",
+    "words": [
+      "颜色",
+      "颜料",
+      "容颜",
+      "颜面"
+    ]
+  },
+  {
+    "char": "全",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "囗",
+    "structure": "",
+    "words": [
+      "全包围"
+    ]
+  },
+  {
+    "char": "辆",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "车",
+    "structure": "左右",
+    "words": [
+      "车辆",
+      "兼辆",
+      "舆辆"
+    ]
+  },
+  {
+    "char": "左",
+    "pinyin": "",
+    "strokes": 4,
+    "radical": "匚",
+    "structure": "",
+    "words": [
+      "左三包围"
+    ]
+  },
+  {
+    "char": "支",
+    "pinyin": "zhī",
+    "strokes": 4,
+    "radical": "支",
+    "structure": "上下",
+    "words": [
+      "支柱",
+      "支付",
+      "支持",
+      "支撑"
+    ]
+  },
+  {
+    "char": "铅",
+    "pinyin": "qiān",
+    "strokes": 10,
+    "radical": "钅",
+    "structure": "左右",
+    "words": [
+      "铅笔",
+      "铅球",
+      "铅丝",
+      "铅粉"
+    ]
+  },
+  {
+    "char": "棵",
+    "pinyin": "kē",
+    "strokes": 12,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "一棵",
+      "两棵",
+      "花棵",
+      "棵子"
+    ]
+  },
+  {
+    "char": "架",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "木",
+    "structure": "上下",
+    "words": [
+      "吵架",
+      "书架",
+      "框架",
+      "打架"
+    ]
+  },
+  {
+    "char": "捉",
+    "pinyin": "zhuō",
+    "strokes": 10,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "捉住",
+      "捉弄",
+      "捕捉",
+      "捉虫"
+    ]
+  },
+  {
+    "char": "急",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "心",
+    "structure": "上下",
+    "words": [
+      "急忙",
+      "着急",
+      "急切",
+      "紧急"
+    ]
+  },
+  {
+    "char": "直",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "目",
+    "structure": "上下",
+    "words": [
+      "直尺",
+      "笔直",
+      "直角",
+      "直线"
+    ]
+  },
+  {
+    "char": "河",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "江河",
+      "河水",
+      "黄河",
+      "河马"
+    ]
+  },
+  {
+    "char": "行",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "行",
+    "structure": "左右",
+    "words": [
+      "行走",
+      "行李",
+      "飞行",
+      "爬行"
+    ]
+  },
+  {
+    "char": "死",
+    "pinyin": "sǐ",
+    "strokes": 6,
+    "radical": "歹",
+    "structure": "左上包围",
+    "words": [
+      "死亡",
+      "生死",
+      "饿死",
+      "死心"
+    ]
+  },
+  {
+    "char": "信",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "相信",
+      "信息",
+      "信封",
+      "信心"
+    ]
+  },
+  {
+    "char": "跟",
+    "pinyin": "gēn",
+    "strokes": 13,
+    "radical": "足",
+    "structure": "左右",
+    "words": [
+      "跟着",
+      "跟从",
+      "跟上",
+      "跟随"
+    ]
+  },
+  {
+    "char": "喊",
+    "pinyin": "hǎn",
+    "strokes": 12,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "喊叫",
+      "呐喊",
+      "喊声",
+      "叫喊"
+    ]
+  },
+  {
+    "char": "身",
+    "pinyin": "shēn",
+    "strokes": 7,
+    "radical": "身",
+    "structure": "单一",
+    "words": [
+      "身体",
+      "身边",
+      "身份",
+      "浑身"
+    ]
+  },
+  {
+    "char": "这",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "这里",
+      "这样",
+      "这个",
+      "这么"
+    ]
+  },
+  {
+    "char": "窝",
+    "pinyin": "wō",
+    "strokes": 12,
+    "radical": "穴",
+    "structure": "上下",
+    "words": [
+      "鸟窝",
+      "酒窝",
+      "燕窝",
+      "被窝"
+    ]
+  },
+  {
+    "char": "单",
+    "pinyin": "dān",
+    "strokes": 8,
+    "radical": "十",
+    "structure": "上下",
+    "words": [
+      "单元",
+      "单位",
+      "床单",
+      "孤单"
+    ]
+  },
+  {
+    "char": "种",
+    "pinyin": "zhǒng",
+    "strokes": 9,
+    "radical": "禾",
+    "structure": "左右",
+    "words": [
+      "种子",
+      "各种",
+      "种田",
+      "种植"
+    ]
+  },
+  {
+    "char": "都",
+    "pinyin": "dōu",
+    "strokes": 10,
+    "radical": "阝",
+    "structure": "左右",
+    "words": [
+      "首都",
+      "都市",
+      "都是",
+      "全都"
+    ]
+  },
+  {
+    "char": "邻",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "阝",
+    "structure": "左右",
+    "words": [
+      "邻居",
+      "相邻",
+      "邻里",
+      "近邻"
+    ]
+  },
+  {
+    "char": "招",
+    "pinyin": "zhāo",
+    "strokes": 8,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "招呼",
+      "招手",
+      "招生",
+      "招待"
+    ]
+  },
+  {
+    "char": "呼",
+    "pinyin": "hū",
+    "strokes": 8,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "呼叫",
+      "招呼",
+      "欢呼",
+      "呼吸"
+    ]
+  },
+  {
+    "char": "怎",
+    "pinyin": "zěn",
+    "strokes": 9,
+    "radical": "心",
+    "structure": "上下",
+    "words": [
+      "怎么",
+      "怎样",
+      "怎说",
+      "怎奈"
+    ]
+  },
+  {
+    "char": "独",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "犭",
+    "structure": "左右",
+    "words": [
+      "独立",
+      "孤独",
+      "独特",
+      "独自"
+    ]
+  },
+  {
+    "char": "绳",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "纟",
+    "structure": "左右",
+    "words": [
+      "跳绳",
+      "绳子",
+      "头绳",
+      "系绳"
+    ]
+  },
+  {
+    "char": "讲",
+    "pinyin": "jiǎng",
+    "strokes": 6,
+    "radical": "讠",
+    "structure": "左右",
+    "words": [
+      "讲话",
+      "讲台",
+      "听讲",
+      "讲课"
+    ]
+  },
+  {
+    "char": "羽",
+    "pinyin": "yǔ",
+    "strokes": 6,
+    "radical": "羽",
+    "structure": "左右",
+    "words": [
+      "羽毛",
+      "羽绒",
+      "羽翼",
+      "关羽"
+    ]
+  },
+  {
+    "char": "球",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "王",
+    "structure": "左右",
+    "words": [
+      "足球",
+      "地球",
+      "皮球",
+      "网球"
+    ]
+  },
+  {
+    "char": "排",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "排列",
+      "排队",
+      "安排",
+      "排斥"
+    ]
+  },
+  {
+    "char": "篮",
+    "pinyin": "",
+    "strokes": 16,
+    "radical": "竹",
+    "structure": "上下",
+    "words": [
+      "篮球",
+      "摇篮",
+      "花篮",
+      "竹篮"
+    ]
+  },
+  {
+    "char": "连",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "连忙",
+      "连线",
+      "连日",
+      "相连"
+    ]
+  },
+  {
+    "char": "运",
+    "pinyin": "yùn",
+    "strokes": 7,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "运动",
+      "运气",
+      "幸运",
+      "好运"
+    ]
+  },
+  {
+    "char": "夜",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "夕",
+    "structure": "上下",
+    "words": [
+      "夜晚",
+      "半夜",
+      "夜色",
+      "深夜"
+    ]
+  },
+  {
+    "char": "思",
+    "pinyin": "sī",
+    "strokes": 9,
+    "radical": "心",
+    "structure": "上下",
+    "words": [
+      "思念",
+      "心思",
+      "思想",
+      "思考"
+    ]
+  },
+  {
+    "char": "床",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "广",
+    "structure": "左上包围",
+    "words": [
+      "起床",
+      "床头",
+      "床单",
+      "木床"
+    ]
+  },
+  {
+    "char": "光",
+    "pinyin": "guāng",
+    "strokes": 6,
+    "radical": "儿",
+    "structure": "上下",
+    "words": [
+      "目光",
+      "月光",
+      "阳光",
+      "眼光"
+    ]
+  },
+  {
+    "char": "举",
+    "pinyin": "jǔ",
+    "strokes": 9,
+    "radical": "丶",
+    "structure": "上下",
+    "words": [
+      "举手",
+      "枚举",
+      "举行",
+      "创举"
+    ]
+  },
+  {
+    "char": "望",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "月",
+    "structure": "上下",
+    "words": [
+      "盼望",
+      "希望",
+      "欲望",
+      "失望"
+    ]
+  },
+  {
+    "char": "低",
+    "pinyin": "dī",
+    "strokes": 7,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "低头",
+      "高低",
+      "低下",
+      "降低"
+    ]
+  },
+  {
+    "char": "故",
+    "pinyin": "gù",
+    "strokes": 9,
+    "radical": "攵",
+    "structure": "左右",
+    "words": [
+      "故乡",
+      "故事",
+      "故土",
+      "故宫"
+    ]
+  },
+  {
+    "char": "敢",
+    "pinyin": "gǎn",
+    "strokes": 11,
+    "radical": "攵",
+    "structure": "左右",
+    "words": [
+      "勇敢",
+      "不敢",
+      "敢于",
+      "果敢"
+    ]
+  },
+  {
+    "char": "往",
+    "pinyin": "wǎng",
+    "strokes": 8,
+    "radical": "彳",
+    "structure": "左右",
+    "words": [
+      "向往",
+      "来往",
+      "往后",
+      "往常"
+    ]
+  },
+  {
+    "char": "外",
+    "pinyin": "",
+    "strokes": 5,
+    "radical": "夕",
+    "structure": "左右",
+    "words": [
+      "另外",
+      "户外",
+      "外公",
+      "外面"
+    ]
+  },
+  {
+    "char": "勇",
+    "pinyin": "yǒng",
+    "strokes": 9,
+    "radical": "力",
+    "structure": "上下",
+    "words": [
+      "勇敢",
+      "勇士",
+      "勇气",
+      "英勇"
+    ]
+  },
+  {
+    "char": "乱",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "乙",
+    "structure": "左右",
+    "words": [
+      "杂乱",
+      "混乱",
+      "凌乱",
+      "胡乱"
+    ]
+  },
+  {
+    "char": "偏",
+    "pinyin": "piān",
+    "strokes": 11,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "偏旁",
+      "偏见",
+      "偏心",
+      "偏僻"
+    ]
+  },
+  {
+    "char": "散",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "攵",
+    "structure": "左右",
+    "words": [
+      "散步",
+      "分散",
+      "走散",
+      "闲散"
+    ]
+  },
+  {
+    "char": "原",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "厂",
+    "structure": "左上包围",
+    "words": [
+      "原因",
+      "原来",
+      "草原",
+      "原则"
+    ]
+  },
+  {
+    "char": "微",
+    "pinyin": "wēi",
+    "strokes": 13,
+    "radical": "彳",
+    "structure": "左中右",
+    "words": [
+      "微笑",
+      "稍微",
+      "微风",
+      "卑微"
+    ]
+  },
+  {
+    "char": "再",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "冂",
+    "structure": "上下",
+    "words": [
+      "再见",
+      "再次",
+      "再来",
+      "再会"
+    ]
+  },
+  {
+    "char": "端",
+    "pinyin": "duān",
+    "strokes": 14,
+    "radical": "立",
+    "structure": "左右",
+    "words": [
+      "端午",
+      "端正",
+      "端庄",
+      "端详"
+    ]
+  },
+  {
+    "char": "粽",
+    "pinyin": "",
+    "strokes": 14,
+    "radical": "米",
+    "structure": "左右",
+    "words": [
+      "粽子",
+      "粽叶",
+      "角粽",
+      "粽粑"
+    ]
+  },
+  {
+    "char": "总",
+    "pinyin": "zǒng",
+    "strokes": 9,
+    "radical": "心",
+    "structure": "上下",
+    "words": [
+      "总之",
+      "总共",
+      "总是",
+      "总结"
+    ]
+  },
+  {
+    "char": "米",
+    "pinyin": "mǐ",
+    "strokes": 6,
+    "radical": "米",
+    "structure": "单一",
+    "words": [
+      "玉米",
+      "大米",
+      "米饭",
+      "小米"
+    ]
+  },
+  {
+    "char": "间",
+    "pinyin": "jiān",
+    "strokes": 7,
+    "radical": "门",
+    "structure": "上三包围",
+    "words": [
+      "时间",
+      "中间",
+      "房间",
+      "空间"
+    ]
+  },
+  {
+    "char": "分",
+    "pinyin": "fēn",
+    "strokes": 4,
+    "radical": "刀",
+    "structure": "上下",
+    "words": [
+      "十分",
+      "分开",
+      "分钟",
+      "分给"
+    ]
+  },
+  {
+    "char": "豆",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "豆",
+    "structure": "单一",
+    "words": [
+      "土豆",
+      "红豆",
+      "豆芽",
+      "豌豆"
+    ]
+  },
+  {
+    "char": "肉",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "肉",
+    "structure": "单一",
+    "words": [
+      "牛肉",
+      "猪肉",
+      "烤肉",
+      "鱼肉"
+    ]
+  },
+  {
+    "char": "带",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "巾",
+    "structure": "上下",
+    "words": [
+      "带领",
+      "海带",
+      "带头",
+      "丝带"
+    ]
+  },
+  {
+    "char": "传",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "传说",
+      "传递",
+      "传闻",
+      "传染"
+    ]
+  },
+  {
+    "char": "虹",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "彩虹",
+      "长虹",
+      "虹桥",
+      "虹光"
+    ]
+  },
+  {
+    "char": "座",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "广",
+    "structure": "左上包围",
+    "words": [
+      "座位",
+      "让座",
+      "星座",
+      "讲座"
+    ]
+  },
+  {
+    "char": "浇",
+    "pinyin": "jiāo",
+    "strokes": 9,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "浇水",
+      "浇灌",
+      "浇溉",
+      "浇洒"
+    ]
+  },
+  {
+    "char": "如",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "女",
+    "structure": "左右",
+    "words": [
+      "如果",
+      "比如",
+      "犹如",
+      "假如"
+    ]
+  },
+  {
+    "char": "洒",
+    "pinyin": "sǎ",
+    "strokes": 9,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "洒脱",
+      "花洒",
+      "泼洒",
+      "洒落"
+    ]
+  },
+  {
+    "char": "挑",
+    "pinyin": "tiāo",
+    "strokes": 9,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "挑战",
+      "挑选",
+      "挑水",
+      "挑拨"
+    ]
+  },
+  {
+    "char": "兴",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "八",
+    "structure": "上下",
+    "words": [
+      "高兴",
+      "兴奋",
+      "兴旺",
+      "兴趣"
+    ]
+  },
+  {
+    "char": "镜",
+    "pinyin": "",
+    "strokes": 16,
+    "radical": "钅",
+    "structure": "左右",
+    "words": [
+      "镜子",
+      "镜匣",
+      "眼镜",
+      "镜头"
+    ]
+  },
+  {
+    "char": "照",
+    "pinyin": "",
+    "strokes": 13,
+    "radical": "灬",
+    "structure": "上下",
+    "words": [
+      "照片",
+      "拍照",
+      "按照",
+      "照顾"
+    ]
+  },
+  {
+    "char": "千",
+    "pinyin": "qiān",
+    "strokes": 3,
+    "radical": "十",
+    "structure": "单一",
+    "words": [
+      "千万",
+      "秋千",
+      "千里",
+      "千金"
+    ]
+  },
+  {
+    "char": "裙",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "衤",
+    "structure": "左右",
+    "words": [
+      "裙子",
+      "围裙",
+      "衣裙",
+      "裙摆"
+    ]
+  },
+  {
+    "char": "眉",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "目",
+    "structure": "左上包围",
+    "words": [
+      "眉毛",
+      "眉头",
+      "皱眉",
+      "眉目"
+    ]
+  },
+  {
+    "char": "嘴",
+    "pinyin": "zuǐ",
+    "strokes": 16,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "嘴巴",
+      "嘴唇",
+      "嘴角",
+      "斗嘴"
+    ]
+  },
+  {
+    "char": "脖",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "脖子",
+      "脖颈",
+      "围脖",
+      "脚脖"
+    ]
+  },
+  {
+    "char": "臂",
+    "pinyin": "",
+    "strokes": 17,
+    "radical": "月",
+    "structure": "上下",
+    "words": [
+      "手臂",
+      "双臂",
+      "臂膀",
+      "臂力"
+    ]
+  },
+  {
+    "char": "肚",
+    "pinyin": "dù",
+    "strokes": 7,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "肚皮",
+      "肚子",
+      "肚量",
+      "肚脐"
+    ]
+  },
+  {
+    "char": "脚",
+    "pinyin": "jiǎo",
+    "strokes": 11,
+    "radical": "月",
+    "structure": "左中右",
+    "words": [
+      "脚步",
+      "手脚",
+      "脚丫",
+      "脚尖"
+    ]
+  },
+  {
+    "char": "蜻",
+    "pinyin": "qīng",
+    "strokes": 14,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "蜻蜓",
+      "蛉蜻",
+      "蜻虰",
+      "蜻蛉"
+    ]
+  },
+  {
+    "char": "蜓",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "蜻蜓",
+      "蜓翼",
+      "青蜓",
+      "螟蜓"
+    ]
+  },
+  {
+    "char": "迷",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "迷你",
+      "迷人",
+      "迷路",
+      "入迷"
+    ]
+  },
+  {
+    "char": "造",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "造句",
+      "打造",
+      "创造",
+      "改造"
+    ]
+  },
+  {
+    "char": "蚂",
+    "pinyin": "mǎ",
+    "strokes": 9,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "蚂蚁",
+      "蚂蚱",
+      "蚂蜂",
+      "蚂蝗"
+    ]
+  },
+  {
+    "char": "蚁",
+    "pinyin": "yǐ",
+    "strokes": 9,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "蚂蚁",
+      "白蚁",
+      "蚁穴",
+      "蚁后"
+    ]
+  },
+  {
+    "char": "食",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "飠",
+    "structure": "上下",
+    "words": [
+      "食品",
+      "食物",
+      "粮食",
+      "食盐"
+    ]
+  },
+  {
+    "char": "蜘",
+    "pinyin": "zhī",
+    "strokes": 14,
+    "radical": "虫",
+    "structure": "左中右",
+    "words": [
+      "蜘蛛",
+      "酶蜘",
+      "蜘蟟",
+      "蛛蜘"
+    ]
+  },
+  {
+    "char": "蛛",
+    "pinyin": "zhū",
+    "strokes": 12,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "蜘蛛",
+      "蛛网",
+      "蛛丝",
+      "蛛蜘"
+    ]
+  },
+  {
+    "char": "网",
+    "pinyin": "wǎng",
+    "strokes": 6,
+    "radical": "冂",
+    "structure": "上三包围",
+    "words": [
+      "上网",
+      "鱼网",
+      "网吧",
+      "网球"
+    ]
+  },
+  {
+    "char": "全",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "囗",
+    "structure": "",
+    "words": [
+      "全包围"
+    ]
+  },
+  {
+    "char": "寒",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "宀",
+    "structure": "上下",
+    "words": [
+      "寒冷",
+      "寒冬",
+      "严寒",
+      "寒霜"
+    ]
+  },
+  {
+    "char": "酷",
+    "pinyin": "kù",
+    "strokes": 14,
+    "radical": "酉",
+    "structure": "左右",
+    "words": [
+      "残酷",
+      "酷暑",
+      "冷酷",
+      "严酷"
+    ]
+  },
+  {
+    "char": "暑",
+    "pinyin": "shǔ",
+    "strokes": 12,
+    "radical": "日",
+    "structure": "上下",
+    "words": [
+      "暑假",
+      "酷暑",
+      "中暑",
+      "大暑"
+    ]
+  },
+  {
+    "char": "凉",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "冫",
+    "structure": "左右",
+    "words": [
+      "凉快",
+      "凉风",
+      "清凉",
+      "凉水"
+    ]
+  },
+  {
+    "char": "细",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "纟",
+    "structure": "左右",
+    "words": [
+      "仔细",
+      "细心",
+      "纤细",
+      "粗细"
+    ]
+  },
+  {
+    "char": "朝",
+    "pinyin": "zhāo",
+    "strokes": 12,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "宋朝",
+      "朝代",
+      "朝霞",
+      "朝阳"
+    ]
+  },
+  {
+    "char": "霞",
+    "pinyin": "",
+    "strokes": 17,
+    "radical": "雨",
+    "structure": "上下",
+    "words": [
+      "朝霞",
+      "晚霞",
+      "彩霞",
+      "霞光"
+    ]
+  },
+  {
+    "char": "夕",
+    "pinyin": "xī",
+    "strokes": 3,
+    "radical": "夕",
+    "structure": "单一",
+    "words": [
+      "夕阳",
+      "七夕",
+      "除夕",
+      "今夕"
+    ]
+  },
+  {
+    "char": "杨",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "杨柳",
+      "杨树",
+      "白杨",
+      "杨梅"
+    ]
+  },
+  {
+    "char": "操",
+    "pinyin": "cāo",
+    "strokes": 16,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "操场",
+      "曹操",
+      "早操",
+      "操作"
+    ]
+  },
+  {
+    "char": "场",
+    "pinyin": "chǎng",
+    "strokes": 6,
+    "radical": "土",
+    "structure": "左右",
+    "words": [
+      "广场",
+      "操场",
+      "市场",
+      "牧场"
+    ]
+  },
+  {
+    "char": "拔",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "拔河",
+      "挺拔",
+      "拔禾",
+      "拔出"
+    ]
+  },
+  {
+    "char": "跑",
+    "pinyin": "pǎo",
+    "strokes": 12,
+    "radical": "足",
+    "structure": "左右",
+    "words": [
+      "跑步",
+      "长跑",
+      "奔跑",
+      "跑车"
+    ]
+  },
+  {
+    "char": "踢",
+    "pinyin": "tī",
+    "strokes": 15,
+    "radical": "足",
+    "structure": "左右",
+    "words": [
+      "踢球",
+      "踢腿",
+      "踢打",
+      "踢脚"
+    ]
+  },
+  {
+    "char": "铃",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "钅",
+    "structure": "左右",
+    "words": [
+      "铃铛",
+      "门铃",
+      "铃声",
+      "风铃"
+    ]
+  },
+  {
+    "char": "热",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "灬",
+    "structure": "上下",
+    "words": [
+      "热闹",
+      "炎热",
+      "闷热",
+      "热水"
+    ]
+  },
+  {
+    "char": "锻",
+    "pinyin": "",
+    "strokes": 14,
+    "radical": "钅",
+    "structure": "左右",
+    "words": [
+      "锻炼",
+      "锻造",
+      "锤锻",
+      "锻打"
+    ]
+  },
+  {
+    "char": "炼",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "火",
+    "structure": "左右",
+    "words": [
+      "锻炼",
+      "提炼",
+      "简炼",
+      "炼铁"
+    ]
+  },
+  {
+    "char": "体",
+    "pinyin": "tǐ",
+    "strokes": 7,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "身体",
+      "字体",
+      "体育",
+      "个体"
+    ]
+  },
+  {
+    "char": "之",
+    "pinyin": "zhī",
+    "strokes": 3,
+    "radical": "丶",
+    "structure": "单一",
+    "words": [
+      "之后",
+      "总之",
+      "之前",
+      "反之"
+    ]
+  },
+  {
+    "char": "性",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "忄",
+    "structure": "左右",
+    "words": [
+      "性格",
+      "个性",
+      "性别",
+      "惰性"
+    ]
+  },
+  {
+    "char": "善",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "善良",
+      "友善",
+      "慈善",
+      "改善"
+    ]
+  },
+  {
+    "char": "习",
+    "pinyin": "",
+    "strokes": 3,
+    "radical": "乙",
+    "structure": "单一",
+    "words": [
+      "学习",
+      "自习",
+      "练习",
+      "习俗"
+    ]
+  },
+  {
+    "char": "教",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "攵",
+    "structure": "左右",
+    "words": [
+      "教室",
+      "教师",
+      "教书",
+      "教育"
+    ]
+  },
+  {
+    "char": "专",
+    "pinyin": "zhuān",
+    "strokes": 4,
+    "radical": "一",
+    "structure": "单一",
+    "words": [
+      "专注",
+      "专心",
+      "专业",
+      "专门"
+    ]
+  },
+  {
+    "char": "幼",
+    "pinyin": "",
+    "strokes": 5,
+    "radical": "幺",
+    "structure": "左右",
+    "words": [
+      "幼儿",
+      "幼稚",
+      "幼小",
+      "年幼"
+    ]
+  },
+  {
+    "char": "玉",
+    "pinyin": "yù",
+    "strokes": 5,
+    "radical": "玉",
+    "structure": "单一",
+    "words": [
+      "玉米",
+      "玉石",
+      "碧玉",
+      "玉兔"
+    ]
+  },
+  {
+    "char": "器",
+    "pinyin": "",
+    "strokes": 16,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "乐器",
+      "兵器",
+      "机器",
+      "器官"
+    ]
+  },
+  {
+    "char": "义",
+    "pinyin": "",
+    "strokes": 3,
+    "radical": "丶",
+    "structure": "单一",
+    "words": [
+      "正义",
+      "义气",
+      "仁义",
+      "含义"
+    ]
+  },
+  {
+    "char": "饭",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "饣",
+    "structure": "左右",
+    "words": [
+      "吃饭",
+      "米饭",
+      "饭碗",
+      "饭盒"
+    ]
+  },
+  {
+    "char": "能",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "月",
+    "structure": "左上包围",
+    "words": [
+      "能够",
+      "能力",
+      "才能",
+      "可能"
+    ]
+  },
+  {
+    "char": "饱",
+    "pinyin": "bǎo",
+    "strokes": 8,
+    "radical": "饣",
+    "structure": "左右",
+    "words": [
+      "饱和",
+      "饱满",
+      "饱胀",
+      "温饱"
+    ]
+  },
+  {
+    "char": "泡",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "气泡",
+      "泡澡",
+      "灯泡",
+      "浸泡"
+    ]
+  },
+  {
+    "char": "轻",
+    "pinyin": "qīng",
+    "strokes": 9,
+    "radical": "车",
+    "structure": "左右",
+    "words": [
+      "轻松",
+      "年轻",
+      "减轻",
+      "轻风"
+    ]
+  },
+  {
+    "char": "鞭",
+    "pinyin": "biān",
+    "strokes": 18,
+    "radical": "革",
+    "structure": "左右",
+    "words": [
+      "鞭炮",
+      "鞭子",
+      "鞭打",
+      "鞭策"
+    ]
+  },
+  {
+    "char": "炮",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "火",
+    "structure": "左右",
+    "words": [
+      "炮火",
+      "鞭炮",
+      "开炮",
+      "炮弹"
+    ]
+  },
+  {
+    "char": "踪",
+    "pinyin": "zōng",
+    "strokes": 15,
+    "radical": "足",
+    "structure": "左右",
+    "words": [
+      "踪迹",
+      "失踪",
+      "跟踪",
+      "行踪"
+    ]
+  },
+  {
+    "char": "迹",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "足迹",
+      "痕迹",
+      "古迹",
+      "踪迹"
+    ]
+  },
+  {
+    "char": "浮",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "浮萍",
+      "浮现",
+      "漂浮",
+      "浮动"
+    ]
+  },
+  {
+    "char": "萍",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "艹",
+    "structure": "左右",
+    "words": [
+      "浮萍",
+      "萍水",
+      "绿萍",
+      "萍踪"
+    ]
+  },
+  {
+    "char": "流",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "溪流",
+      "流星",
+      "交流",
+      "流淌"
+    ]
+  },
+  {
+    "char": "爱",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "爫",
+    "structure": "上下",
+    "words": [
+      "可爱",
+      "爱心",
+      "爱戴",
+      "爱护"
+    ]
+  },
+  {
+    "char": "柔",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "木",
+    "structure": "上下",
+    "words": [
+      "柔软",
+      "柔和",
+      "温柔",
+      "柔美"
+    ]
+  },
+  {
+    "char": "荷",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "艹",
+    "structure": "上下",
+    "words": [
+      "荷花",
+      "荷塘",
+      "荷兰",
+      "荷包"
+    ]
+  },
+  {
+    "char": "角",
+    "pinyin": "jiǎo",
+    "strokes": 7,
+    "radical": "角",
+    "structure": "单一",
+    "words": [
+      "三角",
+      "主角",
+      "直角",
+      "豆角"
+    ]
+  },
+  {
+    "char": "珠",
+    "pinyin": "zhū",
+    "strokes": 10,
+    "radical": "王",
+    "structure": "左右",
+    "words": [
+      "汗珠",
+      "水珠",
+      "珍珠",
+      "露珠"
+    ]
+  },
+  {
+    "char": "摇",
+    "pinyin": "",
+    "strokes": 13,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "摇晃",
+      "摇头",
+      "摇摆",
+      "摇篮"
+    ]
+  },
+  {
+    "char": "躺",
+    "pinyin": "tǎng",
+    "strokes": 15,
+    "radical": "身",
+    "structure": "上下",
+    "words": [
+      "躺椅",
+      "平躺",
+      "躺卧",
+      "躺倒"
+    ]
+  },
+  {
+    "char": "停",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "停止",
+      "停车",
+      "停留",
+      "停顿"
+    ]
+  },
+  {
+    "char": "机",
+    "pinyin": "jī",
+    "strokes": 6,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "飞机",
+      "耳机",
+      "机会",
+      "趁机"
+    ]
+  },
+  {
+    "char": "展",
+    "pinyin": "zhǎn",
+    "strokes": 10,
+    "radical": "尸",
+    "structure": "左上包围",
+    "words": [
+      "发展",
+      "展示",
+      "展现",
+      "开展"
+    ]
+  },
+  {
+    "char": "透",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "透明",
+      "渗透",
+      "穿透",
+      "透风"
+    ]
+  },
+  {
+    "char": "膀",
+    "pinyin": "bǎng",
+    "strokes": 14,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "肩膀",
+      "翅膀",
+      "臂膀",
+      "膀子"
+    ]
+  },
+  {
+    "char": "唱",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "唱歌",
+      "合唱",
+      "吟唱",
+      "唱戏"
+    ]
+  },
+  {
+    "char": "朵",
+    "pinyin": "duǒ",
+    "strokes": 6,
+    "radical": "木",
+    "structure": "上下",
+    "words": [
+      "耳朵",
+      "花朵",
+      "云朵",
+      "朵云"
+    ]
+  },
+  {
+    "char": "腰",
+    "pinyin": "yāo",
+    "strokes": 13,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "弯腰",
+      "山腰",
+      "撑腰",
+      "叉腰"
+    ]
+  },
+  {
+    "char": "沉",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "沉思",
+      "下沉",
+      "沉默",
+      "沉醉"
+    ]
+  },
+  {
+    "char": "伸",
+    "pinyin": "shēn",
+    "strokes": 7,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "伸手",
+      "拉伸",
+      "延伸",
+      "伸展"
+    ]
+  },
+  {
+    "char": "潮",
+    "pinyin": "",
+    "strokes": 15,
+    "radical": "氵",
+    "structure": "左中右",
+    "words": [
+      "潮水",
+      "潮湿",
+      "观潮",
+      "潮流"
+    ]
+  },
+  {
+    "char": "湿",
+    "pinyin": "shī",
+    "strokes": 12,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "潮湿",
+      "湿润",
+      "沾湿",
+      "湿气"
+    ]
+  },
+  {
+    "char": "闷",
+    "pinyin": "mēn",
+    "strokes": 7,
+    "radical": "门",
+    "structure": "上三包围",
+    "words": [
+      "闷热",
+      "纳闷",
+      "郁闷",
+      "解闷"
+    ]
+  },
+  {
+    "char": "消",
+    "pinyin": "xiāo",
+    "strokes": 10,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "取消",
+      "消灭",
+      "消失",
+      "消防"
+    ]
+  },
+  {
+    "char": "息",
+    "pinyin": "xī",
+    "strokes": 10,
+    "radical": "心",
+    "structure": "上下",
+    "words": [
+      "休息",
+      "信息",
+      "叹息",
+      "气息"
+    ]
+  },
+  {
+    "char": "搬",
+    "pinyin": "bān",
+    "strokes": 13,
+    "radical": "扌",
+    "structure": "左中右",
+    "words": [
+      "搬家",
+      "搬运",
+      "搬迁",
+      "搬动"
+    ]
+  },
+  {
+    "char": "棍",
+    "pinyin": "gùn",
+    "strokes": 12,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "冰棍",
+      "木棍",
+      "棍棒",
+      "棍子"
+    ]
+  },
+  {
+    "char": "汤",
+    "pinyin": "tāng",
+    "strokes": 6,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "汤圆",
+      "汤勺",
+      "汤匙",
+      "汤汁"
+    ]
+  },
+  {
+    "char": "扇",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "户",
+    "structure": "左上包围",
+    "words": [
+      "风扇",
+      "扇子",
+      "扇贝",
+      "蒲扇"
+    ]
+  },
+  {
+    "char": "椅",
+    "pinyin": "yǐ",
+    "strokes": 12,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "躺椅",
+      "椅子",
+      "桌椅",
+      "藤椅"
+    ]
+  },
+  {
+    "char": "牵",
+    "pinyin": "qiān",
+    "strokes": 9,
+    "radical": "牛",
+    "structure": "上下",
+    "words": [
+      "牵挂",
+      "牵手",
+      "牵扯",
+      "牵绊"
+    ]
+  },
+  {
+    "char": "织",
+    "pinyin": "zhī",
+    "strokes": 8,
+    "radical": "纟",
+    "structure": "左右",
+    "words": [
+      "纺织",
+      "织布",
+      "组织",
+      "编织"
+    ]
+  },
+  {
+    "char": "斗",
+    "pinyin": "dǒu",
+    "strokes": 4,
+    "radical": "斗",
+    "structure": "单一",
+    "words": [
+      "奋斗",
+      "战斗",
+      "斗争",
+      "斗牛"
+    ]
+  },
+  {
+    "char": "具",
+    "pinyin": "jù",
+    "strokes": 8,
+    "radical": "八",
+    "structure": "上下",
+    "words": [
+      "玩具",
+      "文具",
+      "工具",
+      "具备"
+    ]
+  },
+  {
+    "char": "丢",
+    "pinyin": "diū",
+    "strokes": 6,
+    "radical": "丿",
+    "structure": "上下",
+    "words": [
+      "丢失",
+      "丢掉",
+      "丢脸",
+      "丢弃"
+    ]
+  },
+  {
+    "char": "哪",
+    "pinyin": "nǎ",
+    "strokes": 9,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "哪里",
+      "哪个",
+      "哪些",
+      "哪位"
+    ]
+  },
+  {
+    "char": "新",
+    "pinyin": "xīn",
+    "strokes": 13,
+    "radical": "斤",
+    "structure": "左右",
+    "words": [
+      "新娘",
+      "新闻",
+      "新年",
+      "新鲜"
+    ]
+  },
+  {
+    "char": "每",
+    "pinyin": "měi",
+    "strokes": 7,
+    "radical": "母",
+    "structure": "上下",
+    "words": [
+      "每次",
+      "每天",
+      "每当",
+      "每年"
+    ]
+  },
+  {
+    "char": "她",
+    "pinyin": "tā",
+    "strokes": 6,
+    "radical": "女",
+    "structure": "左右",
+    "words": [
+      "她们",
+      "她的",
+      "她俩",
+      "她说"
+    ]
+  },
+  {
+    "char": "些",
+    "pinyin": "xiē",
+    "strokes": 8,
+    "radical": "二",
+    "structure": "上下",
+    "words": [
+      "哪些",
+      "那些",
+      "这些",
+      "一些"
+    ]
+  },
+  {
+    "char": "仔",
+    "pinyin": "zǐ",
+    "strokes": 5,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "仔细",
+      "牛仔",
+      "公仔",
+      "仔鸡"
+    ]
+  },
+  {
+    "char": "所",
+    "pinyin": "suǒ",
+    "strokes": 8,
+    "radical": "户",
+    "structure": "左右",
+    "words": [
+      "所以",
+      "所有",
+      "场所",
+      "住所"
+    ]
+  },
+  {
+    "char": "伴",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "亻",
+    "structure": "左右",
+    "words": [
+      "伙伴",
+      "同伴",
+      "玩伴",
+      "陪伴"
+    ]
+  },
+  {
+    "char": "钟",
+    "pinyin": "zhōng",
+    "strokes": 9,
+    "radical": "钅",
+    "structure": "左右",
+    "words": [
+      "分钟",
+      "时钟",
+      "闹钟",
+      "钟表"
+    ]
+  },
+  {
+    "char": "丁",
+    "pinyin": "dīng",
+    "strokes": 2,
+    "radical": "一",
+    "structure": "单一",
+    "words": [
+      "园丁",
+      "丁香",
+      "布丁",
+      "补丁"
+    ]
+  },
+  {
+    "char": "元",
+    "pinyin": "",
+    "strokes": 4,
+    "radical": "二",
+    "structure": "单一",
+    "words": [
+      "单元",
+      "元旦",
+      "八元",
+      "元月"
+    ]
+  },
+  {
+    "char": "洗",
+    "pinyin": "xǐ",
+    "strokes": 9,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "冲洗",
+      "洗澡",
+      "洗手",
+      "清洗"
+    ]
+  },
+  {
+    "char": "背",
+    "pinyin": "bēi",
+    "strokes": 9,
+    "radical": "月",
+    "structure": "上下",
+    "words": [
+      "背包",
+      "背诵",
+      "背影",
+      "背后"
+    ]
+  },
+  {
+    "char": "刚",
+    "pinyin": "gāng",
+    "strokes": 6,
+    "radical": "刂",
+    "structure": "左右",
+    "words": [
+      "刚才",
+      "刚好",
+      "刚刚",
+      "金刚"
+    ]
+  },
+  {
+    "char": "共",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "八",
+    "structure": "上下",
+    "words": [
+      "共同",
+      "公共",
+      "总共",
+      "一共"
+    ]
+  },
+  {
+    "char": "决",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "冫",
+    "structure": "左右",
+    "words": [
+      "决定",
+      "决心",
+      "解决",
+      "决斗"
+    ]
+  },
+  {
+    "char": "定",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "宀",
+    "structure": "上下",
+    "words": [
+      "肯定",
+      "决定",
+      "定睛",
+      "约定"
+    ]
+  },
+  {
+    "char": "已",
+    "pinyin": "yǐ",
+    "strokes": 3,
+    "radical": "己",
+    "structure": "单一",
+    "words": [
+      "已经",
+      "而已",
+      "早已",
+      "已往"
+    ]
+  },
+  {
+    "char": "经",
+    "pinyin": "jīng",
+    "strokes": 8,
+    "radical": "纟",
+    "structure": "左右",
+    "words": [
+      "已经",
+      "经过",
+      "经常",
+      "曾经"
+    ]
+  },
+  {
+    "char": "虎",
+    "pinyin": "hǔ",
+    "strokes": 8,
+    "radical": "虍",
+    "structure": "左上包围",
+    "words": [
+      "老虎",
+      "壁虎",
+      "虎口",
+      "马虎"
+    ]
+  },
+  {
+    "char": "熊",
+    "pinyin": "",
+    "strokes": 14,
+    "radical": "灬",
+    "structure": "上下",
+    "words": [
+      "熊猫",
+      "狗熊",
+      "白熊",
+      "棕熊"
+    ]
+  },
+  {
+    "char": "通",
+    "pinyin": "tōng",
+    "strokes": 10,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "通过",
+      "沟通",
+      "交通",
+      "普通"
+    ]
+  },
+  {
+    "char": "注",
+    "pinyin": "zhù",
+    "strokes": 8,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "注意",
+      "专注",
+      "关注",
+      "注视"
+    ]
+  },
+  {
+    "char": "遍",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "普遍",
+      "遍布",
+      "遍地",
+      "遍野"
+    ]
+  },
+  {
+    "char": "百",
+    "pinyin": "bǎi",
+    "strokes": 6,
+    "radical": "白",
+    "structure": "上下",
+    "words": [
+      "百姓",
+      "百万",
+      "一百",
+      "五百"
+    ]
+  },
+  {
+    "char": "舌",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "舌",
+    "structure": "单一",
+    "words": [
+      "舌头",
+      "口舌",
+      "舌尖",
+      "鸭舌"
+    ]
+  },
+  {
+    "char": "鬼",
+    "pinyin": "guǐ",
+    "strokes": 9,
+    "radical": "鬼",
+    "structure": "单一",
+    "words": [
+      "鬼脸",
+      "鬼怪",
+      "鬼魂",
+      "魔鬼"
+    ]
+  },
+  {
+    "char": "准",
+    "pinyin": "zhǔn",
+    "strokes": 10,
+    "radical": "冫",
+    "structure": "左右",
+    "words": [
+      "准备",
+      "准确",
+      "标准",
+      "准时"
+    ]
+  },
+  {
+    "char": "第",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "竹",
+    "structure": "上下",
+    "words": [
+      "第一",
+      "第二",
+      "门第",
+      "第六"
+    ]
+  },
+  {
+    "char": "猴",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "犭",
+    "structure": "左右",
+    "words": [
+      "猴子",
+      "猴王",
+      "猴急",
+      "猿猴"
+    ]
+  },
+  {
+    "char": "结",
+    "pinyin": "jiē",
+    "strokes": 9,
+    "radical": "纟",
+    "structure": "左右",
+    "words": [
+      "团结",
+      "结果",
+      "结束",
+      "结尾"
+    ]
+  },
+  {
+    "char": "扛",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "扛枪",
+      "扛包",
+      "扛活",
+      "扛抬"
+    ]
+  },
+  {
+    "char": "满",
+    "pinyin": "mǎn",
+    "strokes": 13,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "满足",
+      "满分",
+      "满意",
+      "饱满"
+    ]
+  },
+  {
+    "char": "扔",
+    "pinyin": "rēng",
+    "strokes": 5,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "扔掉",
+      "扔弃",
+      "抛扔",
+      "扔货"
+    ]
+  },
+  {
+    "char": "摘",
+    "pinyin": "zhāi",
+    "strokes": 14,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "采摘",
+      "摘抄",
+      "文摘",
+      "摘要"
+    ]
+  },
+  {
+    "char": "瓜",
+    "pinyin": "guā",
+    "strokes": 5,
+    "radical": "瓜",
+    "structure": "单一",
+    "words": [
+      "西瓜",
+      "冬瓜",
+      "丝瓜",
+      "苦瓜"
+    ]
+  },
+  {
+    "char": "抱",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "拥抱",
+      "怀抱",
+      "抱负",
+      "抱怨"
+    ]
+  },
+  {
+    "char": "蹦",
+    "pinyin": "",
+    "strokes": 18,
+    "radical": "足",
+    "structure": "左右",
+    "words": [
+      "蹦床",
+      "蹦跳",
+      "蹦迪",
+      "蹦极"
+    ]
+  },
+  {
+    "char": "追",
+    "pinyin": "zhuī",
+    "strokes": 9,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "追逐",
+      "追赶",
+      "追求",
+      "追捧"
+    ]
+  },
+  {
+    "char": "胖",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "月",
+    "structure": "左右",
+    "words": [
+      "肥胖",
+      "胖子",
+      "发胖",
+      "微胖"
+    ]
+  },
+  {
+    "char": "岁",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "山",
+    "structure": "上下",
+    "words": [
+      "岁月",
+      "周岁",
+      "百岁",
+      "岁数"
+    ]
+  },
+  {
+    "char": "现",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "见",
+    "structure": "左右",
+    "words": [
+      "现在",
+      "出现",
+      "发现",
+      "展现"
+    ]
+  },
+  {
+    "char": "票",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "示",
+    "structure": "上下",
+    "words": [
+      "邮票",
+      "车票",
+      "门票",
+      "股票"
+    ]
+  },
+  {
+    "char": "弓",
+    "pinyin": "gōng",
+    "strokes": 3,
+    "radical": "弓",
+    "structure": "单一",
+    "words": [
+      "弹弓",
+      "弯弓",
+      "弓手",
+      "弓剑"
+    ]
+  },
+  {
+    "char": "甘",
+    "pinyin": "gān",
+    "strokes": 5,
+    "radical": "甘",
+    "structure": "单一",
+    "words": [
+      "甘甜",
+      "甘心",
+      "甘蔗",
+      "甘愿"
+    ]
+  },
+  {
+    "char": "棉",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "棉花",
+      "棉衣",
+      "木棉",
+      "棉被"
+    ]
+  },
+  {
+    "char": "娘",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "女",
+    "structure": "左右",
+    "words": [
+      "姑娘",
+      "新娘",
+      "大娘",
+      "爹娘"
+    ]
+  },
+  {
+    "char": "燕",
+    "pinyin": "",
+    "strokes": 16,
+    "radical": "灬",
+    "structure": "上中下",
+    "words": [
+      "燕子",
+      "飞燕",
+      "海燕",
+      "燕窝"
+    ]
+  },
+  {
+    "char": "别",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "刂",
+    "structure": "左右",
+    "words": [
+      "区别",
+      "别人",
+      "特别",
+      "个别"
+    ]
+  },
+  {
+    "char": "干",
+    "pinyin": "",
+    "strokes": 3,
+    "radical": "干",
+    "structure": "单一",
+    "words": [
+      "干净",
+      "干活",
+      "才干",
+      "干果"
+    ]
+  },
+  {
+    "char": "然",
+    "pinyin": "",
+    "strokes": 12,
+    "radical": "灬",
+    "structure": "上下",
+    "words": [
+      "当然",
+      "忽然",
+      "然后",
+      "突然"
+    ]
+  },
+  {
+    "char": "颗",
+    "pinyin": "kē",
+    "strokes": 14,
+    "radical": "页",
+    "structure": "左右",
+    "words": [
+      "颗粒",
+      "七颗",
+      "饭颗",
+      "麦颗"
+    ]
+  },
+  {
+    "char": "瓢",
+    "pinyin": "",
+    "strokes": 16,
+    "radical": "瓜",
+    "structure": "左右",
+    "words": [
+      "瓢虫",
+      "水瓢",
+      "瓢泼",
+      "一瓢"
+    ]
+  },
+  {
+    "char": "碧",
+    "pinyin": "",
+    "strokes": 14,
+    "radical": "石",
+    "structure": "上下",
+    "words": [
+      "碧绿",
+      "碧玉",
+      "碧水",
+      "碧海"
+    ]
+  },
+  {
+    "char": "吐",
+    "pinyin": "tǔ",
+    "strokes": 6,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "吐气",
+      "吞吐",
+      "谈吐",
+      "吐司"
+    ]
+  },
+  {
+    "char": "咕",
+    "pinyin": "gū",
+    "strokes": 8,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "咕咚",
+      "咕叽",
+      "嘀咕",
+      "咕噜"
+    ]
+  },
+  {
+    "char": "咚",
+    "pinyin": "dōng",
+    "strokes": 8,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "咕咚",
+      "叮咚",
+      "咚咚",
+      "噗咚"
+    ]
+  },
+  {
+    "char": "熟",
+    "pinyin": "",
+    "strokes": 15,
+    "radical": "灬",
+    "structure": "上下",
+    "words": [
+      "成熟",
+      "熟悉",
+      "熟练",
+      "耳熟"
+    ]
+  },
+  {
+    "char": "掉",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "扔掉",
+      "丢掉",
+      "掉头",
+      "抹掉"
+    ]
+  },
+  {
+    "char": "羊",
+    "pinyin": "",
+    "strokes": 6,
+    "radical": "羊",
+    "structure": "单一",
+    "words": [
+      "山羊",
+      "牛羊",
+      "羊毛",
+      "羊群"
+    ]
+  },
+  {
+    "char": "鹿",
+    "pinyin": "lù",
+    "strokes": 11,
+    "radical": "鹿",
+    "structure": "左上包围",
+    "words": [
+      "鹿角",
+      "鹿茸",
+      "白鹿",
+      "鹿皮"
+    ]
+  },
+  {
+    "char": "逃",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "辶",
+    "structure": "左下包围",
+    "words": [
+      "逃跑",
+      "逃脱",
+      "逃亡",
+      "逃走"
+    ]
+  },
+  {
+    "char": "命",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "口",
+    "structure": "上下",
+    "words": [
+      "命令",
+      "救命",
+      "命运",
+      "生命"
+    ]
+  },
+  {
+    "char": "野",
+    "pinyin": "yě",
+    "strokes": 11,
+    "radical": "里",
+    "structure": "左右",
+    "words": [
+      "田野",
+      "荒野",
+      "野花",
+      "野外"
+    ]
+  },
+  {
+    "char": "拦",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "阻拦",
+      "拦截",
+      "拦住",
+      "拦路"
+    ]
+  },
+  {
+    "char": "领",
+    "pinyin": "lǐng",
+    "strokes": 11,
+    "radical": "页",
+    "structure": "左右",
+    "words": [
+      "带领",
+      "本领",
+      "领导",
+      "率领"
+    ]
+  },
+  {
+    "char": "壁",
+    "pinyin": "",
+    "strokes": 16,
+    "radical": "土",
+    "structure": "上下",
+    "words": [
+      "墙壁",
+      "壁虎",
+      "壁纸",
+      "戈壁"
+    ]
+  },
+  {
+    "char": "墙",
+    "pinyin": "",
+    "strokes": 14,
+    "radical": "土",
+    "structure": "左右",
+    "words": [
+      "墙壁",
+      "墙角",
+      "城墙",
+      "院墙"
+    ]
+  },
+  {
+    "char": "蚊",
+    "pinyin": "",
+    "strokes": 10,
+    "radical": "虫",
+    "structure": "左右",
+    "words": [
+      "蚊帐",
+      "蚊虫",
+      "蚊子",
+      "蚊香"
+    ]
+  },
+  {
+    "char": "咬",
+    "pinyin": "yǎo",
+    "strokes": 9,
+    "radical": "口",
+    "structure": "左右",
+    "words": [
+      "咬牙",
+      "叮咬",
+      "咬伤",
+      "咬手"
+    ]
+  },
+  {
+    "char": "断",
+    "pinyin": "",
+    "strokes": 11,
+    "radical": "斤",
+    "structure": "左右",
+    "words": [
+      "断开",
+      "断裂",
+      "判断",
+      "不断"
+    ]
+  },
+  {
+    "char": "拨",
+    "pinyin": "bō",
+    "strokes": 8,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "拨动",
+      "挑拨",
+      "拨打",
+      "拨开"
+    ]
+  },
+  {
+    "char": "甩",
+    "pinyin": "shuǎi",
+    "strokes": 5,
+    "radical": "用",
+    "structure": "单一",
+    "words": [
+      "甩手",
+      "甩开",
+      "甩卖",
+      "甩货"
+    ]
+  },
+  {
+    "char": "赶",
+    "pinyin": "gǎn",
+    "strokes": 10,
+    "radical": "走",
+    "structure": "左下包围",
+    "words": [
+      "赶快",
+      "赶集",
+      "追赶",
+      "赶紧"
+    ]
+  },
+  {
+    "char": "房",
+    "pinyin": "",
+    "strokes": 8,
+    "radical": "户",
+    "structure": "左上包围",
+    "words": [
+      "房间",
+      "房屋",
+      "房子",
+      "厂房"
+    ]
+  },
+  {
+    "char": "转",
+    "pinyin": "zhuǎn",
+    "strokes": 8,
+    "radical": "车",
+    "structure": "左右",
+    "words": [
+      "转弯",
+      "转身",
+      "旋转",
+      "转眼"
+    ]
+  },
+  {
+    "char": "卫",
+    "pinyin": "",
+    "strokes": 3,
+    "radical": "卩",
+    "structure": "单一",
+    "words": [
+      "守卫",
+      "保卫",
+      "卫生",
+      "侍卫"
+    ]
+  },
+  {
+    "char": "刷",
+    "pinyin": "shuā",
+    "strokes": 8,
+    "radical": "刂",
+    "structure": "左右",
+    "words": [
+      "牙刷",
+      "印刷",
+      "冲刷",
+      "刷新"
+    ]
+  },
+  {
+    "char": "梳",
+    "pinyin": "shū",
+    "strokes": 11,
+    "radical": "木",
+    "structure": "左右",
+    "words": [
+      "梳妆",
+      "梳子",
+      "梳头",
+      "梳理"
+    ]
+  },
+  {
+    "char": "擦",
+    "pinyin": "cā",
+    "strokes": 17,
+    "radical": "扌",
+    "structure": "左右",
+    "words": [
+      "擦拭",
+      "擦洗",
+      "擦亮",
+      "摩擦"
+    ]
+  },
+  {
+    "char": "皂",
+    "pinyin": "",
+    "strokes": 7,
+    "radical": "白",
+    "structure": "上下",
+    "words": [
+      "肥皂",
+      "香皂",
+      "皂角",
+      "皂荚"
+    ]
+  },
+  {
+    "char": "澡",
+    "pinyin": "zǎo",
+    "strokes": 16,
+    "radical": "氵",
+    "structure": "左右",
+    "words": [
+      "洗澡",
+      "泡澡",
+      "冲澡",
+      "澡堂"
+    ]
+  },
+  {
+    "char": "盆",
+    "pinyin": "",
+    "strokes": 9,
+    "radical": "皿",
+    "structure": "上下",
+    "words": [
+      "盆栽",
+      "花盆",
+      "脸盆",
+      "澡盆"
+    ]
+  }
+]

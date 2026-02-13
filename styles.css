@@ -1,0 +1,637 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #FF6B6B;
+    --secondary-color: #4ECDC4;
+    --accent-color: #FFE66D;
+    --text-color: #2C3E50;
+    --background-color: #F7F9FC;
+    --card-bg: #FFFFFF;
+    --success-color: #2ECC71;
+    --error-color: #E74C3C;
+}
+
+body {
+    font-family: 'Comic Sans MS', 'Arial Rounded MT Bold', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: var(--text-color);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: var(--primary-color);
+    text-shadow: 2px 2px 0 var(--accent-color);
+    margin-bottom: 10px;
+    animation: bounce 2s infinite;
+}
+
+header p {
+    font-size: 1.2em;
+    color: var(--secondary-color);
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.main-nav {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px 0;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.main-nav .container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    font-size: 1.2em;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    background: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.nav-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nav-btn.active {
+    background: var(--secondary-color);
+    transform: scale(1.1);
+}
+
+.mode {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.mode.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Flashcard Styles */
+.mode-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.control-btn {
+    font-size: 1em;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    background: var(--secondary-color);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.control-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.control-btn:active {
+    transform: translateY(0);
+}
+
+.flashcard-container {
+    perspective: 1000px;
+    margin: 40px auto;
+    max-width: 500px;
+}
+
+.flashcard {
+    background: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+    min-height: 400px;
+    cursor: pointer;
+}
+
+.flashcard.flipped {
+    transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.flashcard-back {
+    transform: rotateY(180deg);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.char-display {
+    font-size: 8em;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin: 20px 0;
+    text-shadow: 3px 3px 0 var(--accent-color);
+}
+
+.pinyin-display {
+    font-size: 2em;
+    color: var(--text-color);
+    margin: 10px 0;
+}
+
+    .strokes-display {
+        font-size: 1.3em;
+        color: var(--secondary-color);
+        margin: 10px 0;
+        padding: 10px 20px;
+        background: var(--accent-color);
+        border-radius: 20px;
+    }
+    .radical-display,
+    .structure-display {
+    font-size: 1.4em;
+    margin: 10px 0;
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+}
+
+.words-title {
+    font-size: 1.5em;
+    margin: 20px 0 10px 0;
+    font-weight: bold;
+}
+
+.words-display {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.word-tag {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 1.3em;
+    transition: all 0.3s ease;
+}
+
+.word-tag:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: scale(1.1);
+}
+
+.flip-btn {
+    margin-top: 30px;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 30px;
+    background: var(--primary-color);
+    color: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.flip-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.progress-display {
+    text-align: center;
+    font-size: 1.3em;
+    margin: 20px 0;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Handwriting Toggle */
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* Handwriting Styles */
+.handwriting-section {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.handwriting-section.hidden {
+    display: none;
+}
+
+.handwriting-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.handwriting-header h3 {
+    color: var(--primary-color);
+    margin: 0;
+    font-size: 1.5em;
+}
+
+.handwriting-controls {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.control-btn.small {
+    font-size: 0.9em;
+    padding: 10px 20px;
+}
+
+.handwriting-canvas-container {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    border: 3px solid var(--primary-color);
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.char-trace {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12em;
+    color: rgba(255, 107, 107, 0.15);
+    font-weight: bold;
+    pointer-events: none;
+    user-select: none;
+    z-index: 1;
+}
+
+#handwritingCanvas {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border-radius: 12px;
+    touch-action: none;
+    cursor: crosshair;
+    z-index: 2;
+    position: relative;
+}
+
+.handwriting-tips {
+    text-align: center;
+    margin-top: 15px;
+    color: var(--secondary-color);
+    font-size: 1.1em;
+}
+
+.handwriting-tips p {
+    margin: 0;
+}
+
+/* Matching Game Styles */
+.game-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px 30px;
+    border-radius: 20px;
+    margin: 30px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.score-display,
+.timer-display {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.matching-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.match-card {
+    background: var(--card-bg);
+    border: 4px solid var(--secondary-color);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 2em;
+    font-weight: bold;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.match-card[data-type="pinyin"] {
+    font-size: 1.3em;
+    color: var(--primary-color);
+    font-family: 'Arial', sans-serif;
+}
+
+.match-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.match-card.selected {
+    background: var(--accent-color);
+    border-color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.match-card.matched {
+    background: var(--success-color);
+    border-color: var(--success-color);
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.match-card.wrong {
+    background: var(--error-color);
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    75% { transform: translateX(10px); }
+}
+
+.match-feedback {
+    text-align: center;
+    font-size: 1.5em;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.match-feedback.correct {
+    background: var(--success-color);
+    color: white;
+}
+
+.match-feedback.wrong {
+    background: var(--error-color);
+    color: white;
+}
+
+.game-placeholder {
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 1.5em;
+    color: white;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+}
+
+/* Quiz Styles */
+.quiz-container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 40px;
+    margin: 30px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-question {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.quiz-question .char-display {
+    font-size: 6em;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.quiz-question .question-text {
+    font-size: 1.5em;
+    margin: 20px 0;
+    color: var(--text-color);
+}
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.quiz-option {
+    padding: 20px;
+    border: 3px solid var(--secondary-color);
+    border-radius: 15px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 1.3em;
+    text-align: center;
+}
+
+.quiz-option:hover {
+    background: var(--secondary-color);
+    color: white;
+    transform: scale(1.05);
+}
+
+.quiz-option.correct {
+    background: var(--success-color);
+    border-color: var(--success-color);
+    color: white;
+}
+
+.quiz-option.wrong {
+    background: var(--error-color);
+    border-color: var(--error-color);
+    color: white;
+}
+
+.quiz-feedback {
+    text-align: center;
+    font-size: 1.5em;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.quiz-feedback.correct {
+    background: var(--success-color);
+    color: white;
+}
+
+.quiz-feedback.wrong {
+    background: var(--error-color);
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+    color: white;
+    font-size: 1.2em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    .nav-btn {
+        padding: 12px 20px;
+        font-size: 1em;
+    }
+
+    .char-display {
+        font-size: 5em;
+    }
+
+    .pinyin-display {
+        font-size: 1.5em;
+    }
+
+    .quiz-options {
+        grid-template-columns: 1fr;
+    }
+
+    .matching-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .handwriting-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .handwriting-controls {
+        width: 100%;
+        justify-content: flex-start;
+        margin-top: 10px;
+    }
+    
+    #handwritingCanvas {
+        height: 300px;
+    }
+    
+    .char-trace {
+        font-size: 8em;
+    }
+}
+
+    .match-card {
+        font-size: 1.5em;
+        min-height: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-nav .container {
+        flex-direction: column;
+    }
+
+    .nav-btn {
+        width: 100%;
+    }
+
+    .game-info {
+        flex-direction: column;
+    }
+
+    .matching-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .handwriting-header h3 {
+        font-size: 1.3em;
+    }
+    
+    .control-btn.small {
+        font-size: 0.8em;
+        padding: 8px 15px;
+    }
+    
+    #handwritingCanvas {
+        height: 250px;
+    }
+}

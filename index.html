@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一年级生字学习乐园</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🎨 一年级生字学习乐园 🎨</h1>
+            <p>快乐学习，天天进步！</p>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <button class="nav-btn active" data-mode="flashcards">📚 生字卡片</button>
+            <button class="nav-btn" data-mode="matching">🎮 配对游戏</button>
+            <button class="nav-btn" data-mode="quiz">✨ 测验挑战</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Flashcards Mode -->
+        <section id="flashcards" class="mode active">
+            <div class="mode-controls">
+                <button class="control-btn" id="prevCard">⬅️ 上一个</button>
+                <button class="control-btn" id="shuffleCards">🔀 随机</button>
+                <button class="control-btn" id="nextCard">下一个 ➡️</button>
+            </div>
+
+            <div class="flashcard-container">
+                <div class="flashcard" id="flashcard">
+                    <div class="flashcard-front">
+                        <div class="char-display" id="charDisplay">霜</div>
+                        <div class="pinyin-display" id="pinyinDisplay">shuāng</div>
+                        <div class="strokes-display" id="strokesDisplay">17画</div>
+                        <button class="flip-btn" id="flipCard">翻转卡片</button>
+                    </div>
+                    <div class="flashcard-back">
+                        <div class="radical-display" id="radicalDisplay">部首: 雨</div>
+                        <div class="structure-display" id="structureDisplay">结构: 上下</div>
+                        <div class="words-title">词语学习</div>
+                        <div class="words-display" id="wordsDisplay">
+                            <span class="word-tag">风霜</span>
+                            <span class="word-tag">冰霜</span>
+                            <span class="word-tag">秋霜</span>
+                            <span class="word-tag">霜降</span>
+                        </div>
+                        <button class="flip-btn" id="flipCardBack">翻回正面</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-display">
+                <span id="currentIndex">1</span> / <span id="totalCards">321</span>
+            </div>
+
+            <div class="handwriting-toggle-container">
+
+            <div class="handwriting-toggle-container">
+                <button class="control-btn small" id="toggleHandwriting">✏️ 手写练习：显示</button>
+            </div>
+
+            <div class="handwriting-section" id="handwritingSection">
+                <div class="handwriting-header">
+                    <h3>✏️ 手写练习</h3>
+                    <div class="handwriting-controls">
+                        <button class="control-btn small" id="clearCanvas">🗑️ 清除</button>
+                        <button class="control-btn small" id="undoCanvas">↩️ 撤销</button>
+                    </div>
+                </div>
+                <div class="handwriting-canvas-container">
+                    <div class="char-trace" id="charTrace">霜</div>
+                    <canvas id="handwritingCanvas"></canvas>
+                </div>
+                <div class="handwriting-tips">
+                    <p>💡 提示：用手指或笔在方框里写字</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Matching Game Mode -->
+        <section id="matching" class="mode">
+            <div class="game-info">
+                <div class="score-display">得分: <span id="matchScore">0</span></div>
+                <div class="timer-display">时间: <span id="matchTimer">00:00</span></div>
+                <button class="control-btn" id="startMatchingGame">开始游戏</button>
+                <button class="control-btn" id="resetMatchingGame">重置游戏</button>
+            </div>
+
+            <div class="matching-grid" id="matchingGrid">
+                <!-- Matching cards will be generated here -->
+                <div class="game-placeholder">点击"开始游戏"开始配对游戏！</div>
+            </div>
+
+            <div class="match-feedback" id="matchFeedback"></div>
+        </section>
+
+        <!-- Quiz Mode -->
+        <section id="quiz" class="mode">
+            <div class="game-info">
+                <div class="score-display">得分: <span id="quizScore">0</span></div>
+                <div class="progress-display">题目: <span id="quizProgress">0</span>/10</div>
+                <button class="control-btn" id="startQuiz">开始测验</button>
+            </div>
+
+            <div class="quiz-container" id="quizContainer">
+                <div class="game-placeholder">点击"开始测验"开始挑战！</div>
+            </div>
+
+            <div class="quiz-feedback" id="quizFeedback"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>🌟 加油！你是最棒的！ 🌟</p>
+        </div>
+    </footer>
+
+    <script src="characters.json"></script>
+    <script src="app.js"></script>
+</body>
+</html>
